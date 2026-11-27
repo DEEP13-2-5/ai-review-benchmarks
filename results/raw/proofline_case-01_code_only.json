@@ -1,0 +1,138 @@
+{
+  "provider": "proofline",
+  "repo": "DEEP13-2-5/A",
+  "case_id": "01",
+  "context_mode": "code_only",
+  "status": "completed",
+  "pr_number": 1,
+  "pr_url": "https://github.com/DEEP13-2-5/A/pull/1",
+  "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+  "head_sha": "b42257746fa78caad922340082a2a27ed00cdeb8",
+  "created_at": "2026-11-26T17:59:16.664263+00:00",
+  "completed_at": "2026-11-26T17:59:18.407309+00:00",
+  "ready": true,
+  "quota_stop": false,
+  "actors": [
+    "prooflinedev[bot]"
+  ],
+  "combined_text": "<!-- proofline:review-comment -->\n<!-- proofline:review-publication:2a3d0ca0-9ebb-4d42-a356-bbc34efbc95a -->\n**Proofline** has 1 new finding to review.\n\n[View full review in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a218d9-4ecb-7659-b194-6753ad864ea0)\n\nThis change got a quick review of its diff. [Review this change in more depth](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a218d9-4ecb-7659-b194-6753ad864ea0)\n\n<!-- proofline:published-findings -->\n<!-- proofline:published-finding-series=01a218d9-e033-701e-9926-beae054ece62 -->\n<!-- proofline:published-thread-series=01a218d9-e033-701e-9926-beae054ece62 -->\n<!-- /proofline:published-findings -->\n<!-- proofline:published-code=01a218d9-e039-75d1-ab05-83c0f8afcb45 -->\n<!-- proofline:published-code-thread=01a218d9-e039-75d1-ab05-83c0f8afcb45 -->\n\n<!-- proofline:finding-series=01a218d9-e033-701e-9926-beae054ece62 -->\n<!-- proofline:finding-state=NEW -->\n**Warning** \u00b7 History skips deliveries with tied timestamps at page boundaries\n\n`history` sorts by `scheduled_at` and `id` but resumes using only `scheduled_at < ?`, excluding unseen deliveries tied with the last row.\n\nWhen a timestamp spans two pages, following `next_cursor` silently skips the remaining deliveries at that timestamp.\n\nEncode both `scheduled_at` and `id` in the cursor, accept that cursor in the CLI, and compare both fields in descending sort order.\n\n[View finding in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a218d9-4ecb-7659-b194-6753ad864ea0/findings/01a218d9-e039-75d1-ab05-83c0f8afcb45)",
+  "reviews": [
+    {
+      "id": 6078173495,
+      "node_id": "PRR_kwDOV9KgQM8AAAABakmRNw",
+      "user": {
+        "login": "prooflinedev[bot]",
+        "id": 318282779,
+        "node_id": "BOT_kgDOEvicGw",
+        "avatar_url": "https://avatars.githubusercontent.com/in/4636559?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/prooflinedev%5Bbot%5D",
+        "html_url": "https://github.com/apps/prooflinedev",
+        "followers_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<!-- proofline:review-comment -->\n<!-- proofline:review-publication:2a3d0ca0-9ebb-4d42-a356-bbc34efbc95a -->\n**Proofline** has 1 new finding to review.\n\n[View full review in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a218d9-4ecb-7659-b194-6753ad864ea0)\n\nThis change got a quick review of its diff. [Review this change in more depth](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a218d9-4ecb-7659-b194-6753ad864ea0)\n\n<!-- proofline:published-findings -->\n<!-- proofline:published-finding-series=01a218d9-e033-701e-9926-beae054ece62 -->\n<!-- proofline:published-thread-series=01a218d9-e033-701e-9926-beae054ece62 -->\n<!-- /proofline:published-findings -->\n<!-- proofline:published-code=01a218d9-e039-75d1-ab05-83c0f8afcb45 -->\n<!-- proofline:published-code-thread=01a218d9-e039-75d1-ab05-83c0f8afcb45 -->",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/DEEP13-2-5/A/pull/1#pullrequestreview-6078173495",
+      "pull_request_url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/1",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/DEEP13-2-5/A/pull/1#pullrequestreview-6078173495"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/DEEP13-2-5/A/pulls/1"
+        }
+      },
+      "submitted_at": "2026-11-26T17:14:25Z",
+      "commit_id": "b42257746fa78caad922340082a2a27ed00cdeb8"
+    }
+  ],
+  "review_comments": [
+    {
+      "url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/comments/4711568089",
+      "pull_request_review_id": 6078173495,
+      "id": 4711568089,
+      "node_id": "PRRC_kwDOV9KgQM8AAAABGNTS2Q",
+      "diff_hunk": "@@ -42,11 +42,11 @@ def history(db, limit, cursor=None):\n     query = \"SELECT id, report, scheduled_at FROM deliveries\"\n     params = []\n     if cursor is not None:\n-        query += \" WHERE id < ?\"\n+        query += \" WHERE scheduled_at < ?\"\n         params.append(cursor)\n-    query += \" ORDER BY id DESC LIMIT ?\"\n+    query += \" ORDER BY scheduled_at DESC, id DESC LIMIT ?\"",
+      "path": "reports.py",
+      "commit_id": "b42257746fa78caad922340082a2a27ed00cdeb8",
+      "original_commit_id": "b42257746fa78caad922340082a2a27ed00cdeb8",
+      "user": {
+        "login": "prooflinedev[bot]",
+        "id": 318282779,
+        "node_id": "BOT_kgDOEvicGw",
+        "avatar_url": "https://avatars.githubusercontent.com/in/4636559?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/prooflinedev%5Bbot%5D",
+        "html_url": "https://github.com/apps/prooflinedev",
+        "followers_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<!-- proofline:finding-series=01a218d9-e033-701e-9926-beae054ece62 -->\n<!-- proofline:finding-state=NEW -->\n**Warning** \u00b7 History skips deliveries with tied timestamps at page boundaries\n\n`history` sorts by `scheduled_at` and `id` but resumes using only `scheduled_at < ?`, excluding unseen deliveries tied with the last row.\n\nWhen a timestamp spans two pages, following `next_cursor` silently skips the remaining deliveries at that timestamp.\n\nEncode both `scheduled_at` and `id` in the cursor, accept that cursor in the CLI, and compare both fields in descending sort order.\n\n[View finding in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a218d9-4ecb-7659-b194-6753ad864ea0/findings/01a218d9-e039-75d1-ab05-83c0f8afcb45)",
+      "created_at": "2026-11-26T17:14:25Z",
+      "updated_at": "2026-11-26T17:14:25Z",
+      "html_url": "https://github.com/DEEP13-2-5/A/pull/1#discussion_r4711568089",
+      "pull_request_url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/1",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/DEEP13-2-5/A/pulls/comments/4711568089"
+        },
+        "html": {
+          "href": "https://github.com/DEEP13-2-5/A/pull/1#discussion_r4711568089"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/DEEP13-2-5/A/pulls/1"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/comments/4711568089/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": 45,
+      "original_start_line": 45,
+      "start_side": "RIGHT",
+      "line": 47,
+      "original_line": 47,
+      "side": "RIGHT",
+      "author_association": "NONE",
+      "original_position": 8,
+      "position": 8,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "issue_comments": []
+}

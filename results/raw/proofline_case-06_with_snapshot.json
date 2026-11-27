@@ -1,0 +1,138 @@
+{
+  "provider": "proofline",
+  "repo": "DEEP13-2-5/A",
+  "case_id": "06",
+  "context_mode": "with_snapshot",
+  "status": "completed",
+  "pr_number": 11,
+  "pr_url": "https://github.com/DEEP13-2-5/A/pull/11",
+  "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+  "head_sha": "fcb0c2a94196532d3d49af8d99d731474b00c1c2",
+  "created_at": "2026-11-26T18:45:55.681210+00:00",
+  "completed_at": "2026-11-26T18:47:53.793161+00:00",
+  "ready": true,
+  "quota_stop": false,
+  "actors": [
+    "prooflinedev[bot]"
+  ],
+  "combined_text": "<!-- proofline:review-comment -->\n<!-- proofline:review-publication:fe359077-0f90-4c88-a815-bced5d65f673 -->\n**Proofline** has 1 new finding to review.\n\n[View full review in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2192d-bc43-722b-bb58-ad2d4e99d7bb)\n\nThis change got a quick review of its diff. [Review this change in more depth](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2192d-bc43-722b-bb58-ad2d4e99d7bb)\n\n<!-- proofline:published-findings -->\n<!-- proofline:published-finding-series=01a2192f-4630-7136-9875-10df61744749 -->\n<!-- proofline:published-thread-series=01a2192f-4630-7136-9875-10df61744749 -->\n<!-- /proofline:published-findings -->\n<!-- proofline:published-code=01a2192f-4634-7402-9759-8c0a458c2688 -->\n<!-- proofline:published-code-thread=01a2192f-4634-7402-9759-8c0a458c2688 -->\n\n<!-- proofline:finding-series=01a2192f-4630-7136-9875-10df61744749 -->\n<!-- proofline:finding-state=NEW -->\n**Warning** \u00b7 The documented worker leaves newly scheduled reports pending\n\n`schedule` now writes `report-dispatch`, but the documented worker still selects only `reports`.\n\nFollowing the quickstart delivers zero jobs and leaves the newly scheduled report pending.\n\nKeep the queue name `reports`, or update the worker instructions and migrate pending jobs to `report-dispatch`.\n\n[View finding in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2192d-bc43-722b-bb58-ad2d4e99d7bb/findings/01a2192f-4634-7402-9759-8c0a458c2688)",
+  "reviews": [
+    {
+      "id": 6079152113,
+      "node_id": "PRR_kwDOV9KgQM8AAAABalh_8Q",
+      "user": {
+        "login": "prooflinedev[bot]",
+        "id": 318282779,
+        "node_id": "BOT_kgDOEvicGw",
+        "avatar_url": "https://avatars.githubusercontent.com/in/4636559?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/prooflinedev%5Bbot%5D",
+        "html_url": "https://github.com/apps/prooflinedev",
+        "followers_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<!-- proofline:review-comment -->\n<!-- proofline:review-publication:fe359077-0f90-4c88-a815-bced5d65f673 -->\n**Proofline** has 1 new finding to review.\n\n[View full review in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2192d-bc43-722b-bb58-ad2d4e99d7bb)\n\nThis change got a quick review of its diff. [Review this change in more depth](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2192d-bc43-722b-bb58-ad2d4e99d7bb)\n\n<!-- proofline:published-findings -->\n<!-- proofline:published-finding-series=01a2192f-4630-7136-9875-10df61744749 -->\n<!-- proofline:published-thread-series=01a2192f-4630-7136-9875-10df61744749 -->\n<!-- /proofline:published-findings -->\n<!-- proofline:published-code=01a2192f-4634-7402-9759-8c0a458c2688 -->\n<!-- proofline:published-code-thread=01a2192f-4634-7402-9759-8c0a458c2688 -->",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/DEEP13-2-5/A/pull/11#pullrequestreview-6079152113",
+      "pull_request_url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/11",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/DEEP13-2-5/A/pull/11#pullrequestreview-6079152113"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/DEEP13-2-5/A/pulls/11"
+        }
+      },
+      "submitted_at": "2026-11-26T18:47:42Z",
+      "commit_id": "fcb0c2a94196532d3d49af8d99d731474b00c1c2"
+    }
+  ],
+  "review_comments": [
+    {
+      "url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/comments/4712364498",
+      "pull_request_review_id": 6079152113,
+      "id": 4712364498,
+      "node_id": "PRRC_kwDOV9KgQM8AAAABGOD50g",
+      "diff_hunk": "@@ -6,7 +6,7 @@\n from pathlib import Path\n \n \n-DELIVERY_QUEUE = \"reports\"\n+DELIVERY_QUEUE = \"report-dispatch\"",
+      "path": "reports.py",
+      "commit_id": "fcb0c2a94196532d3d49af8d99d731474b00c1c2",
+      "original_commit_id": "fcb0c2a94196532d3d49af8d99d731474b00c1c2",
+      "user": {
+        "login": "prooflinedev[bot]",
+        "id": 318282779,
+        "node_id": "BOT_kgDOEvicGw",
+        "avatar_url": "https://avatars.githubusercontent.com/in/4636559?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/prooflinedev%5Bbot%5D",
+        "html_url": "https://github.com/apps/prooflinedev",
+        "followers_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<!-- proofline:finding-series=01a2192f-4630-7136-9875-10df61744749 -->\n<!-- proofline:finding-state=NEW -->\n**Warning** \u00b7 The documented worker leaves newly scheduled reports pending\n\n`schedule` now writes `report-dispatch`, but the documented worker still selects only `reports`.\n\nFollowing the quickstart delivers zero jobs and leaves the newly scheduled report pending.\n\nKeep the queue name `reports`, or update the worker instructions and migrate pending jobs to `report-dispatch`.\n\n[View finding in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2192d-bc43-722b-bb58-ad2d4e99d7bb/findings/01a2192f-4634-7402-9759-8c0a458c2688)",
+      "created_at": "2026-11-26T18:47:42Z",
+      "updated_at": "2026-11-26T18:47:42Z",
+      "html_url": "https://github.com/DEEP13-2-5/A/pull/11#discussion_r4712364498",
+      "pull_request_url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/11",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/DEEP13-2-5/A/pulls/comments/4712364498"
+        },
+        "html": {
+          "href": "https://github.com/DEEP13-2-5/A/pull/11#discussion_r4712364498"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/DEEP13-2-5/A/pulls/11"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/comments/4712364498/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 9,
+      "original_line": 9,
+      "side": "RIGHT",
+      "author_association": "NONE",
+      "original_position": 5,
+      "position": 5,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "issue_comments": []
+}

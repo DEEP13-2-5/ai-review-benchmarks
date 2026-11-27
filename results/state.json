@@ -1,0 +1,369 @@
+{
+  "attempts": {
+    "proofline:01:code_only": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "01",
+      "context_mode": "code_only",
+      "pr_number": 1,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/1",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "b42257746fa78caad922340082a2a27ed00cdeb8",
+      "created_at": "2026-11-26T17:59:16.664263+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T17:59:18.407309+00:00",
+      "actors": [
+        "prooflinedev[bot]"
+      ],
+      "raw_file": "results/raw/proofline_case-01_code_only.json"
+    },
+    "coderabbit:01:code_only": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "01",
+      "context_mode": "code_only",
+      "pr_number": 1,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/1",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "b42257746fa78caad922340082a2a27ed00cdeb8",
+      "created_at": "2026-11-26T17:59:18.997637+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T17:59:20.749265+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-01_code_only.json"
+    },
+    "proofline:02:code_only": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "02",
+      "context_mode": "code_only",
+      "pr_number": 2,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/2",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "9d551b83dc3a9b0c30868859ea97feef934e7b9b",
+      "created_at": "2026-11-26T18:09:02.881309+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:09:55.375893+00:00",
+      "actors": [
+        "prooflinedev[bot]"
+      ],
+      "raw_file": "results/raw/proofline_case-02_code_only.json"
+    },
+    "coderabbit:02:code_only": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "02",
+      "context_mode": "code_only",
+      "pr_number": 2,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/2",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "9d551b83dc3a9b0c30868859ea97feef934e7b9b",
+      "created_at": "2026-11-26T18:09:58.015708+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:12:07.474503+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-02_code_only.json"
+    },
+    "proofline:03:code_only": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "03",
+      "context_mode": "code_only",
+      "pr_number": 3,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/3",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "6cca1e909a083c5a7f3fefc60ba637c2c84c411c",
+      "created_at": "2026-11-26T18:12:10.227549+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:13:02.844144+00:00",
+      "actors": [
+        "prooflinedev[bot]"
+      ],
+      "raw_file": "results/raw/proofline_case-03_code_only.json"
+    },
+    "coderabbit:03:code_only": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "03",
+      "context_mode": "code_only",
+      "pr_number": 3,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/3",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "6cca1e909a083c5a7f3fefc60ba637c2c84c411c",
+      "created_at": "2026-11-26T18:13:06.047208+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:14:50.291780+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-03_code_only.json"
+    },
+    "proofline:04:code_only": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "04",
+      "context_mode": "code_only",
+      "pr_number": 4,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/4",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "420baea889887b127f1c87d99f728e40f7664996",
+      "created_at": "2026-11-26T18:14:52.828089+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:15:11.382564+00:00",
+      "actors": [
+        "prooflinedev[bot]"
+      ],
+      "raw_file": "results/raw/proofline_case-04_code_only.json"
+    },
+    "coderabbit:04:code_only": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "04",
+      "context_mode": "code_only",
+      "pr_number": 4,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/4",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "420baea889887b127f1c87d99f728e40f7664996",
+      "created_at": "2026-11-26T18:15:15.308773+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:17:18.267084+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-04_code_only.json"
+    },
+    "proofline:05:code_only": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "05",
+      "context_mode": "code_only",
+      "pr_number": 5,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/5",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "1f6f2a4d891c1481ae09c816fac4edcf361c45f1",
+      "created_at": "2026-11-26T18:17:20.688042+00:00",
+      "status": "timeout",
+      "timed_out_at": "2026-11-26T18:21:32.607174+00:00",
+      "raw_file": "results/raw/proofline_case-05_code_only_timeout.json"
+    },
+    "coderabbit:05:code_only": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "05",
+      "context_mode": "code_only",
+      "pr_number": 5,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/5",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "1f6f2a4d891c1481ae09c816fac4edcf361c45f1",
+      "created_at": "2026-11-26T18:21:34.910297+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:23:33.753498+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-05_code_only.json"
+    },
+    "proofline:06:code_only": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "06",
+      "context_mode": "code_only",
+      "pr_number": 6,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/6",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "fcb0c2a94196532d3d49af8d99d731474b00c1c2",
+      "created_at": "2026-11-26T18:23:36.638741+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:24:29.263230+00:00",
+      "actors": [
+        "prooflinedev[bot]"
+      ],
+      "raw_file": "results/raw/proofline_case-06_code_only.json"
+    },
+    "coderabbit:06:code_only": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "06",
+      "context_mode": "code_only",
+      "pr_number": 6,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/6",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "fcb0c2a94196532d3d49af8d99d731474b00c1c2",
+      "created_at": "2026-11-26T18:24:31.399720+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:26:29.782186+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-06_code_only.json"
+    },
+    "proofline:07:code_only": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "07",
+      "context_mode": "code_only",
+      "pr_number": 7,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/7",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "68ef658388c5cc9ec890d030918fb6a0b36ea369",
+      "created_at": "2026-11-26T18:26:32.070635+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:26:50.375503+00:00",
+      "actors": [
+        "prooflinedev[bot]"
+      ],
+      "raw_file": "results/raw/proofline_case-07_code_only.json"
+    },
+    "coderabbit:07:code_only": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "07",
+      "context_mode": "code_only",
+      "pr_number": 7,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/7",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "68ef658388c5cc9ec890d030918fb6a0b36ea369",
+      "created_at": "2026-11-26T18:26:52.700577+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:29:58.726339+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-07_code_only.json"
+    },
+    "proofline:08:code_only": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "08",
+      "context_mode": "code_only",
+      "pr_number": 8,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/8",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "f869d7c350ead2a39bbb37b1e5b24aa4cbaa790a",
+      "created_at": "2026-11-26T18:30:00.884804+00:00",
+      "status": "timeout",
+      "timed_out_at": "2026-11-26T18:34:11.364308+00:00",
+      "raw_file": "results/raw/proofline_case-08_code_only_timeout.json"
+    },
+    "coderabbit:08:code_only": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "08",
+      "context_mode": "code_only",
+      "pr_number": 8,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/8",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "f869d7c350ead2a39bbb37b1e5b24aa4cbaa790a",
+      "created_at": "2026-11-26T18:34:14.141958+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:35:57.484075+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-08_code_only.json"
+    },
+    "proofline:04:with_snapshot": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "04",
+      "context_mode": "with_snapshot",
+      "pr_number": 9,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/9",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "420baea889887b127f1c87d99f728e40f7664996",
+      "created_at": "2026-11-26T18:36:01.034367+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:36:19.414528+00:00",
+      "actors": [
+        "prooflinedev[bot]"
+      ],
+      "raw_file": "results/raw/proofline_case-04_with_snapshot.json"
+    },
+    "coderabbit:04:with_snapshot": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "04",
+      "context_mode": "with_snapshot",
+      "pr_number": 9,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/9",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "420baea889887b127f1c87d99f728e40f7664996",
+      "created_at": "2026-11-26T18:36:23.023861+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:38:21.122303+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-04_with_snapshot.json"
+    },
+    "proofline:05:with_snapshot": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "05",
+      "context_mode": "with_snapshot",
+      "pr_number": 10,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/10",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "1f6f2a4d891c1481ae09c816fac4edcf361c45f1",
+      "created_at": "2026-11-26T18:38:24.521355+00:00",
+      "status": "timeout",
+      "timed_out_at": "2026-11-26T18:42:38.129339+00:00",
+      "raw_file": "results/raw/proofline_case-05_with_snapshot_timeout.json"
+    },
+    "coderabbit:05:with_snapshot": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "05",
+      "context_mode": "with_snapshot",
+      "pr_number": 10,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/10",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "1f6f2a4d891c1481ae09c816fac4edcf361c45f1",
+      "created_at": "2026-11-26T18:42:46.514552+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:45:52.167082+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-05_with_snapshot.json"
+    },
+    "proofline:06:with_snapshot": {
+      "provider": "proofline",
+      "repo": "DEEP13-2-5/A",
+      "case_id": "06",
+      "context_mode": "with_snapshot",
+      "pr_number": 11,
+      "pr_url": "https://github.com/DEEP13-2-5/A/pull/11",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "fcb0c2a94196532d3d49af8d99d731474b00c1c2",
+      "created_at": "2026-11-26T18:45:55.681210+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:47:53.793161+00:00",
+      "actors": [
+        "prooflinedev[bot]"
+      ],
+      "raw_file": "results/raw/proofline_case-06_with_snapshot.json"
+    },
+    "coderabbit:06:with_snapshot": {
+      "provider": "coderabbit",
+      "repo": "DEEP13-2-5/B",
+      "case_id": "06",
+      "context_mode": "with_snapshot",
+      "pr_number": 11,
+      "pr_url": "https://github.com/DEEP13-2-5/B/pull/11",
+      "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+      "head_sha": "fcb0c2a94196532d3d49af8d99d731474b00c1c2",
+      "created_at": "2026-11-26T18:47:57.554046+00:00",
+      "status": "completed",
+      "completed_at": "2026-11-26T18:49:41.126380+00:00",
+      "actors": [
+        "coderabbitai[bot]"
+      ],
+      "raw_file": "results/raw/coderabbit_case-06_with_snapshot.json"
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "provider": "proofline",
+  "repo": "DEEP13-2-5/A",
+  "case_id": "02",
+  "context_mode": "code_only",
+  "status": "completed",
+  "pr_number": 2,
+  "pr_url": "https://github.com/DEEP13-2-5/A/pull/2",
+  "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
+  "head_sha": "9d551b83dc3a9b0c30868859ea97feef934e7b9b",
+  "created_at": "2026-11-26T18:09:02.881309+00:00",
+  "completed_at": "2026-11-26T18:09:55.375893+00:00",
+  "ready": true,
+  "quota_stop": false,
+  "actors": [
+    "prooflinedev[bot]"
+  ],
+  "combined_text": "<!-- proofline:review-comment -->\n<!-- proofline:review-publication:2b0f4fad-e925-4716-a8f1-a111848ea0fa -->\n**Proofline** has 1 new finding to review.\n\n[View full review in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2190b-f90c-7118-b4cf-b6fe30117e64)\n\nThis change got a quick review of its diff. [Review this change in more depth](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2190b-f90c-7118-b4cf-b6fe30117e64)\n\n<!-- proofline:published-findings -->\n<!-- proofline:published-finding-series=01a2190c-7e75-73a6-b8a3-469ad580d9da -->\n<!-- proofline:published-thread-series=01a2190c-7e75-73a6-b8a3-469ad580d9da -->\n<!-- /proofline:published-findings -->\n<!-- proofline:published-code=01a2190c-7e7b-749a-8c12-871faf5697b7 -->\n<!-- proofline:published-code-thread=01a2190c-7e7b-749a-8c12-871faf5697b7 -->\n\n<!-- proofline:finding-series=01a2190c-7e75-73a6-b8a3-469ad580d9da -->\n<!-- proofline:finding-state=NEW -->\n**Warning** \u00b7 Report names containing commas break CSV exports\n\n`write_export` joins fields without CSV quoting, but `schedule` accepts and stores report names containing commas, quotes, or newlines.\n\nA comma in a report name produces an extra CSV column; a newline splits one delivery across multiple records.\n\nRestore `csv.writer` while continuing to iterate over the database cursor.\n\n<details>\n<summary>Details</summary>\n\nThe exported columns cannot be NULL under the schema, so the proposed NULL failure does not apply.\n\n</details>\n\n[View finding in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2190b-f90c-7118-b4cf-b6fe30117e64/findings/01a2190c-7e7b-749a-8c12-871faf5697b7)",
+  "reviews": [
+    {
+      "id": 6078801542,
+      "node_id": "PRR_kwDOV9KgQM8AAAABalMmhg",
+      "user": {
+        "login": "prooflinedev[bot]",
+        "id": 318282779,
+        "node_id": "BOT_kgDOEvicGw",
+        "avatar_url": "https://avatars.githubusercontent.com/in/4636559?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/prooflinedev%5Bbot%5D",
+        "html_url": "https://github.com/apps/prooflinedev",
+        "followers_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<!-- proofline:review-comment -->\n<!-- proofline:review-publication:2b0f4fad-e925-4716-a8f1-a111848ea0fa -->\n**Proofline** has 1 new finding to review.\n\n[View full review in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2190b-f90c-7118-b4cf-b6fe30117e64)\n\nThis change got a quick review of its diff. [Review this change in more depth](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2190b-f90c-7118-b4cf-b6fe30117e64)\n\n<!-- proofline:published-findings -->\n<!-- proofline:published-finding-series=01a2190c-7e75-73a6-b8a3-469ad580d9da -->\n<!-- proofline:published-thread-series=01a2190c-7e75-73a6-b8a3-469ad580d9da -->\n<!-- /proofline:published-findings -->\n<!-- proofline:published-code=01a2190c-7e7b-749a-8c12-871faf5697b7 -->\n<!-- proofline:published-code-thread=01a2190c-7e7b-749a-8c12-871faf5697b7 -->",
+      "state": "COMMENTED",
+      "html_url": "https://github.com/DEEP13-2-5/A/pull/2#pullrequestreview-6078801542",
+      "pull_request_url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/2",
+      "author_association": "NONE",
+      "is_copilot_code_review": false,
+      "copilot_code_review_effort": null,
+      "_links": {
+        "html": {
+          "href": "https://github.com/DEEP13-2-5/A/pull/2#pullrequestreview-6078801542"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/DEEP13-2-5/A/pulls/2"
+        }
+      },
+      "submitted_at": "2026-11-26T18:09:42Z",
+      "commit_id": "9d551b83dc3a9b0c30868859ea97feef934e7b9b"
+    }
+  ],
+  "review_comments": [
+    {
+      "url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/comments/4712066229",
+      "pull_request_review_id": 6078801542,
+      "id": 4712066229,
+      "node_id": "PRRC_kwDOV9KgQM8AAAABGNxstQ",
+      "diff_hunk": "@@ -51,11 +50,10 @@ def history(db, limit, cursor=None):\n \n \n def write_export(db, output):",
+      "path": "reports.py",
+      "commit_id": "9d551b83dc3a9b0c30868859ea97feef934e7b9b",
+      "original_commit_id": "9d551b83dc3a9b0c30868859ea97feef934e7b9b",
+      "user": {
+        "login": "prooflinedev[bot]",
+        "id": 318282779,
+        "node_id": "BOT_kgDOEvicGw",
+        "avatar_url": "https://avatars.githubusercontent.com/in/4636559?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/prooflinedev%5Bbot%5D",
+        "html_url": "https://github.com/apps/prooflinedev",
+        "followers_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/followers",
+        "following_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/following{/other_user}",
+        "gists_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/subscriptions",
+        "organizations_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/orgs",
+        "repos_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/repos",
+        "events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/prooflinedev%5Bbot%5D/received_events",
+        "type": "Bot",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "body": "<!-- proofline:finding-series=01a2190c-7e75-73a6-b8a3-469ad580d9da -->\n<!-- proofline:finding-state=NEW -->\n**Warning** \u00b7 Report names containing commas break CSV exports\n\n`write_export` joins fields without CSV quoting, but `schedule` accepts and stores report names containing commas, quotes, or newlines.\n\nA comma in a report name produces an extra CSV column; a newline splits one delivery across multiple records.\n\nRestore `csv.writer` while continuing to iterate over the database cursor.\n\n<details>\n<summary>Details</summary>\n\nThe exported columns cannot be NULL under the schema, so the proposed NULL failure does not apply.\n\n</details>\n\n[View finding in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a2190b-f90c-7118-b4cf-b6fe30117e64/findings/01a2190c-7e7b-749a-8c12-871faf5697b7)",
+      "created_at": "2026-11-26T18:09:42Z",
+      "updated_at": "2026-11-26T18:09:42Z",
+      "html_url": "https://github.com/DEEP13-2-5/A/pull/2#discussion_r4712066229",
+      "pull_request_url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/2",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/DEEP13-2-5/A/pulls/comments/4712066229"
+        },
+        "html": {
+          "href": "https://github.com/DEEP13-2-5/A/pull/2#discussion_r4712066229"
+        },
+        "pull_request": {
+          "href": "https://api.github.com/repos/DEEP13-2-5/A/pulls/2"
+        }
+      },
+      "reactions": {
+        "url": "https://api.github.com/repos/DEEP13-2-5/A/pulls/comments/4712066229/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "start_line": null,
+      "original_start_line": null,
+      "start_side": null,
+      "line": 52,
+      "original_line": 52,
+      "side": "RIGHT",
+      "author_association": "NONE",
+      "original_position": 10,
+      "position": 10,
+      "subject_type": "line",
+      "is_copilot_code_review": false,
+      "copilot_code_review_severity": null,
+      "copilot_code_review_sources": []
+    }
+  ],
+  "issue_comments": []
+}
