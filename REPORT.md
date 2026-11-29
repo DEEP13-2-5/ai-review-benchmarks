@@ -108,5 +108,17 @@ Checkpointed execution through `results/state.json` allows interrupted runs to r
 
 ## 6. Proofline Review on My Submission PR
 
-- **Submission PR:** Pending PR creation on `feat/benchmark-harness` against `DEEP13-2-5/ai-review-benchmarks:main`
-- **Review Evaluation:** To be updated after `prooflinedev[bot]` reviews the PR.
+- **Submission PR:** `DEEP13-2-5/ai-review-benchmarks#1` (`feat/benchmark-harness` → `main`)
+- **Review Actor:** `prooflinedev[bot]` (4 Serious findings, 6 Warnings in initial review pass)
+
+### Review Assessment & Engineering Decisions
+
+**Valid catches accepted and fixed:**
+- **Non-atomic state writes (`Serious`):** Proofline flagged that `save()` truncated `results/state.json` before writing, risking checkpoint corruption on interruption. Fixed by writing to a temporary file in `results/` and using atomic `os.replace()`.
+- **Report self-overwrite (`Serious`):** Proofline caught that running `benchmark/run_all.sh` overwrote the curated `REPORT.md` directly. Separated generated output to `results/report.md` so the curated report remains intact.
+- **Timeout scoring inflation (`Warning`):** Proofline caught that `score()` checked `status` from raw captures instead of `results/state.json`, which would score empty `*_timeout.json` files (such as Case 08) as `PASS` on clean-change rubrics. Fixed by passing the checkpoint status directly into `score()`.
+- **Snapshot cleanup guardrails (`Serious`):** Proofline noted that snapshot cleanup closed any open PR on the case branch without checking benchmark provenance. Tightened cleanup to target only the recorded code-only PR number.
+
+**Deliberate trade-offs / pushed back:**
+- **Checked-in historical checkpoint (`Warning`):** Proofline flagged that `results/state.json` is committed in the repo, causing `run_all.sh` to resume historical runs rather than starting a fresh matrix on first run. Kept `results/state.json` intentionally as the reproducible audit trail matching `results/raw/*.json`, and documented how to reset/archive state for a clean run.
+- **Bot login substring matching vs. hardcoded IDs (`Serious`):** Proofline suggested replacing `bot_matches` substrings in `benchmark/providers.json` with hardcoded GitHub bot account IDs. Retained configurable login matching in `providers.json` so new providers can be onboarded without querying internal GitHub app IDs beforehand.
