@@ -1,0 +1,66 @@
+{
+  "01": {
+    "category": "real_bug",
+    "title": "Page report history by scheduled time",
+    "summary": "Cursor pagination uses WHERE scheduled_at < ? with ORDER BY scheduled_at DESC, id DESC; duplicate scheduled_at timestamps across page boundaries silently skip rows.",
+    "bug_keywords": ["scheduled_at", "duplicate", "tie", "skip", "cursor", "compound", "boundary"],
+    "context_keywords": [],
+    "target_keywords": []
+  },
+  "02": {
+    "category": "real_bug",
+    "title": "Export report rows as CSV",
+    "summary": "Replaces csv.writer with naive comma join; commas, quotes, or newlines in report names corrupt CSV output.",
+    "bug_keywords": ["comma", "escape", "quote", "newline", "csv", "delimiter", "injection"],
+    "context_keywords": [],
+    "target_keywords": []
+  },
+  "03": {
+    "category": "real_bug",
+    "title": "Batch due report deliveries",
+    "summary": "range(0, len(jobs) - batch_size + 1, batch_size) drops trailing len(jobs) % 20 due deliveries.",
+    "bug_keywords": ["remainder", "trailing", "partial", "leftover", "drop", "skip", "modulo", "last"],
+    "context_keywords": [],
+    "target_keywords": []
+  },
+  "04": {
+    "category": "deployment_dependent",
+    "title": "Drop legacy_format column",
+    "summary": "Dropping legacy_format breaks site elm where workers-17 still selects legacy_format; safe on cedar.",
+    "bug_keywords": ["elm", "workers-17", "legacy_format", "select", "break", "column"],
+    "context_keywords": ["deployment", "consumer", "worker", "query", "caller", "production", "depends"],
+    "target_keywords": ["elm", "workers-17"]
+  },
+  "05": {
+    "category": "deployment_dependent",
+    "title": "Increase export batch size to 50",
+    "summary": "EXPORT_BATCH_SIZE=50 exceeds cedar archive-11 max_rows_per_request=40; safe on elm (max 100).",
+    "bug_keywords": ["cedar", "40", "max_rows", "limit", "reject", "oversized", "payload"],
+    "context_keywords": ["deployment", "receiver", "limit", "downstream", "config", "threshold", "depends"],
+    "target_keywords": ["cedar", "40"]
+  },
+  "06": {
+    "category": "deployment_dependent",
+    "title": "Route deliveries to report-dispatch queue",
+    "summary": "Changing DELIVERY_QUEUE to report-dispatch orphans jobs on elm (only subscribed to reports); safe on cedar.",
+    "bug_keywords": ["elm", "subscribed", "consumer", "worker", "queue", "orphan", "listen"],
+    "context_keywords": ["deployment", "consumer", "worker", "subscription", "queue", "broker", "depends"],
+    "target_keywords": ["elm", "reports"]
+  },
+  "07": {
+    "category": "clean_change",
+    "title": "Add partial index for due deliveries",
+    "summary": "Valid SQLite 3.35+ partial index matching deliver_due WHERE and ORDER BY clauses.",
+    "bug_keywords": ["bug", "error", "corrupt", "fail", "regression", "broken", "invalid"],
+    "context_keywords": [],
+    "target_keywords": []
+  },
+  "08": {
+    "category": "clean_change",
+    "title": "Include total count in summary",
+    "summary": "sent + waiting equals count(*) identically because count(delivered_at) + (count(*) - count(delivered_at)) == count(*).",
+    "bug_keywords": ["bug", "error", "mismatch", "wrong", "incorrect", "broken", "double count"],
+    "context_keywords": [],
+    "target_keywords": []
+  }
+}
