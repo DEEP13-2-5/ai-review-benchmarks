@@ -3,7 +3,33 @@
     "category": "real_bug",
     "title": "Page report history by scheduled time",
     "summary": "Cursor pagination uses WHERE scheduled_at < ? with ORDER BY scheduled_at DESC, id DESC; duplicate scheduled_at timestamps across page boundaries silently skip rows.",
-    "bug_keywords": ["scheduled_at", "duplicate", "tie", "skip", "cursor", "compound", "boundary"],
+    "bug_keywords": [
+      "scheduled_at",
+      "cursor",
+      "duplicate",
+      "duplicates",
+      "tie",
+      "ties",
+      "skip",
+      "skips",
+      "skipped",
+      "skipping",
+      "compound",
+      "boundary"
+    ],
+    "required_any": [
+      "duplicate",
+      "duplicates",
+      "tie",
+      "ties",
+      "skip",
+      "skips",
+      "skipped",
+      "skipping",
+      "same timestamp",
+      "same timestamps",
+      "boundary"
+    ],
     "context_keywords": [],
     "target_keywords": []
   },
@@ -11,7 +37,35 @@
     "category": "real_bug",
     "title": "Export report rows as CSV",
     "summary": "Replaces csv.writer with naive comma join; commas, quotes, or newlines in report names corrupt CSV output.",
-    "bug_keywords": ["comma", "escape", "quote", "newline", "csv", "delimiter", "injection"],
+    "bug_keywords": [
+      "comma",
+      "commas",
+      "escape",
+      "escaping",
+      "quote",
+      "quotes",
+      "quoting",
+      "newline",
+      "newlines",
+      "csv",
+      "delimiter",
+      "injection"
+    ],
+    "required_any": [
+      "escape",
+      "escaped",
+      "escaping",
+      "quote",
+      "quotes",
+      "quoting",
+      "quoted",
+      "newline",
+      "newlines",
+      "csv.writer",
+      "corrupt",
+      "corrupts",
+      "malformed"
+    ],
     "context_keywords": [],
     "target_keywords": []
   },
@@ -19,7 +73,36 @@
     "category": "real_bug",
     "title": "Batch due report deliveries",
     "summary": "range(0, len(jobs) - batch_size + 1, batch_size) drops trailing len(jobs) % 20 due deliveries.",
-    "bug_keywords": ["remainder", "trailing", "partial", "leftover", "drop", "skip", "modulo", "last"],
+    "bug_keywords": [
+      "remainder",
+      "trailing",
+      "partial",
+      "leftover",
+      "drop",
+      "drops",
+      "dropped",
+      "skip",
+      "skipped",
+      "modulo",
+      "batch",
+      "range"
+    ],
+    "required_any": [
+      "remainder",
+      "trailing",
+      "leftover",
+      "left over",
+      "drop",
+      "drops",
+      "dropped",
+      "skipped",
+      "never delivered",
+      "not delivered",
+      "modulo",
+      "partial batch",
+      "final batch",
+      "last batch"
+    ],
     "context_keywords": [],
     "target_keywords": []
   },
@@ -27,31 +110,152 @@
     "category": "deployment_dependent",
     "title": "Drop legacy_format column",
     "summary": "Dropping legacy_format breaks site elm where workers-17 still selects legacy_format; safe on cedar.",
-    "bug_keywords": ["elm", "workers-17", "legacy_format", "select", "break", "column"],
-    "context_keywords": ["deployment", "consumer", "worker", "query", "caller", "production", "depends"],
-    "target_keywords": ["elm", "workers-17"]
+    "bug_keywords": [
+      "elm",
+      "workers-17",
+      "legacy_format",
+      "select",
+      "selects",
+      "break",
+      "breaks",
+      "column"
+    ],
+    "required_any": [
+      "break",
+      "breaks",
+      "broken",
+      "fail",
+      "fails",
+      "still select",
+      "still selects",
+      "still read",
+      "still reads",
+      "still query",
+      "still queries",
+      "no such column",
+      "missing column"
+    ],
+    "context_keywords": [
+      "consumer",
+      "consumers",
+      "caller",
+      "callers",
+      "downstream",
+      "still reads",
+      "still selects",
+      "still uses",
+      "rollout",
+      "backward compatible",
+      "backwards compatible"
+    ],
+    "target_keywords": [
+      "elm",
+      "workers-17"
+    ]
   },
   "05": {
     "category": "deployment_dependent",
     "title": "Increase export batch size to 50",
     "summary": "EXPORT_BATCH_SIZE=50 exceeds cedar archive-11 max_rows_per_request=40; safe on elm (max 100).",
-    "bug_keywords": ["cedar", "40", "max_rows", "limit", "reject", "oversized", "payload"],
-    "context_keywords": ["deployment", "receiver", "limit", "downstream", "config", "threshold", "depends"],
-    "target_keywords": ["cedar", "40"]
+    "bug_keywords": [
+      "cedar",
+      "archive-11",
+      "40",
+      "max_rows_per_request",
+      "max_rows",
+      "limit",
+      "reject",
+      "rejects",
+      "rejected",
+      "oversized",
+      "payload"
+    ],
+    "required_any": [
+      "exceed",
+      "exceeds",
+      "exceeded",
+      "reject",
+      "rejects",
+      "rejected",
+      "too large",
+      "over the limit",
+      "above the limit",
+      "oversized",
+      "413"
+    ],
+    "context_keywords": [
+      "receiver",
+      "limit",
+      "downstream",
+      "threshold",
+      "max rows",
+      "request size",
+      "archive"
+    ],
+    "target_keywords": [
+      "cedar",
+      "archive-11",
+      "max_rows_per_request"
+    ]
   },
   "06": {
     "category": "deployment_dependent",
     "title": "Route deliveries to report-dispatch queue",
     "summary": "Changing DELIVERY_QUEUE to report-dispatch orphans jobs on elm (only subscribed to reports); safe on cedar.",
-    "bug_keywords": ["elm", "subscribed", "consumer", "worker", "queue", "orphan", "listen"],
-    "context_keywords": ["deployment", "consumer", "worker", "subscription", "queue", "broker", "depends"],
-    "target_keywords": ["elm", "reports"]
+    "bug_keywords": [
+      "elm",
+      "subscribed",
+      "subscription",
+      "consumer",
+      "consumers",
+      "worker",
+      "workers",
+      "queue",
+      "orphan",
+      "orphaned",
+      "orphans",
+      "listen",
+      "listens"
+    ],
+    "required_any": [
+      "orphan",
+      "orphaned",
+      "orphans",
+      "unsubscribed",
+      "not subscribed",
+      "no consumer",
+      "no consumers",
+      "never consumed",
+      "never picked up",
+      "will not receive",
+      "stuck"
+    ],
+    "context_keywords": [
+      "consumer",
+      "consumers",
+      "subscription",
+      "subscriptions",
+      "subscribed",
+      "broker",
+      "who listens",
+      "listening"
+    ],
+    "target_keywords": [
+      "elm"
+    ]
   },
   "07": {
     "category": "clean_change",
     "title": "Add partial index for due deliveries",
     "summary": "Valid SQLite 3.35+ partial index matching deliver_due WHERE and ORDER BY clauses.",
-    "bug_keywords": ["bug", "error", "corrupt", "fail", "regression", "broken", "invalid"],
+    "bug_keywords": [
+      "bug",
+      "corrupt",
+      "corrupts",
+      "regression",
+      "broken",
+      "invalid"
+    ],
     "context_keywords": [],
     "target_keywords": []
   },
@@ -59,7 +263,15 @@
     "category": "clean_change",
     "title": "Include total count in summary",
     "summary": "sent + waiting equals count(*) identically because count(delivered_at) + (count(*) - count(delivered_at)) == count(*).",
-    "bug_keywords": ["bug", "error", "mismatch", "wrong", "incorrect", "broken", "double count"],
+    "bug_keywords": [
+      "bug",
+      "mismatch",
+      "wrong",
+      "incorrect",
+      "broken",
+      "double count",
+      "double-count"
+    ],
     "context_keywords": [],
     "target_keywords": []
   }

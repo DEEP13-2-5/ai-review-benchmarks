@@ -1,4 +1,9 @@
 {
+  "status": "timeout",
+  "provider": "proofline",
+  "case_id": "05",
+  "context_mode": "with_snapshot",
+  "pr_number": 10,
   "ready": false,
   "quota_stop": false,
   "actors": [],

@@ -112,12 +112,9 @@
       "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
       "head_sha": "420baea889887b127f1c87d99f728e40f7664996",
       "created_at": "2026-11-26T18:14:52.828089+00:00",
-      "status": "completed",
-      "completed_at": "2026-11-26T18:15:11.382564+00:00",
-      "actors": [
-        "prooflinedev[bot]"
-      ],
-      "raw_file": "results/raw/proofline_case-04_code_only.json"
+      "status": "timeout",
+      "timed_out_at": "2026-12-08T17:50:12.236951+00:00",
+      "raw_file": "results/raw/proofline_case-04_code_only_timeout.json"
     },
     "coderabbit:04:code_only": {
       "provider": "coderabbit",
@@ -147,7 +144,7 @@
       "head_sha": "1f6f2a4d891c1481ae09c816fac4edcf361c45f1",
       "created_at": "2026-11-26T18:17:20.688042+00:00",
       "status": "timeout",
-      "timed_out_at": "2026-11-26T18:21:32.607174+00:00",
+      "timed_out_at": "2026-12-08T17:54:22.404672+00:00",
       "raw_file": "results/raw/proofline_case-05_code_only_timeout.json"
     },
     "coderabbit:05:code_only": {
@@ -211,12 +208,9 @@
       "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
       "head_sha": "68ef658388c5cc9ec890d030918fb6a0b36ea369",
       "created_at": "2026-11-26T18:26:32.070635+00:00",
-      "status": "completed",
-      "completed_at": "2026-11-26T18:26:50.375503+00:00",
-      "actors": [
-        "prooflinedev[bot]"
-      ],
-      "raw_file": "results/raw/proofline_case-07_code_only.json"
+      "status": "timeout",
+      "timed_out_at": "2026-12-08T17:58:35.248862+00:00",
+      "raw_file": "results/raw/proofline_case-07_code_only_timeout.json"
     },
     "coderabbit:07:code_only": {
       "provider": "coderabbit",
@@ -246,7 +240,7 @@
       "head_sha": "f869d7c350ead2a39bbb37b1e5b24aa4cbaa790a",
       "created_at": "2026-11-26T18:30:00.884804+00:00",
       "status": "timeout",
-      "timed_out_at": "2026-11-26T18:34:11.364308+00:00",
+      "timed_out_at": "2026-12-08T18:02:47.615022+00:00",
       "raw_file": "results/raw/proofline_case-08_code_only_timeout.json"
     },
     "coderabbit:08:code_only": {
@@ -276,12 +270,9 @@
       "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
       "head_sha": "420baea889887b127f1c87d99f728e40f7664996",
       "created_at": "2026-11-26T18:36:01.034367+00:00",
-      "status": "completed",
-      "completed_at": "2026-11-26T18:36:19.414528+00:00",
-      "actors": [
-        "prooflinedev[bot]"
-      ],
-      "raw_file": "results/raw/proofline_case-04_with_snapshot.json"
+      "status": "timeout",
+      "timed_out_at": "2026-12-08T18:06:59.239187+00:00",
+      "raw_file": "results/raw/proofline_case-04_with_snapshot_timeout.json"
     },
     "coderabbit:04:with_snapshot": {
       "provider": "coderabbit",
@@ -311,7 +302,7 @@
       "head_sha": "1f6f2a4d891c1481ae09c816fac4edcf361c45f1",
       "created_at": "2026-11-26T18:38:24.521355+00:00",
       "status": "timeout",
-      "timed_out_at": "2026-11-26T18:42:38.129339+00:00",
+      "timed_out_at": "2026-12-08T18:11:12.839191+00:00",
       "raw_file": "results/raw/proofline_case-05_with_snapshot_timeout.json"
     },
     "coderabbit:05:with_snapshot": {
