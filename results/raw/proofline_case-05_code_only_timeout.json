@@ -1,0 +1,14 @@
+{
+  "status": "timeout",
+  "provider": "proofline",
+  "case_id": "05",
+  "context_mode": "code_only",
+  "pr_number": 5,
+  "ready": false,
+  "quota_stop": false,
+  "actors": [],
+  "combined_text": "",
+  "reviews": [],
+  "review_comments": [],
+  "issue_comments": []
+}

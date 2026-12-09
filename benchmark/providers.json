@@ -1,0 +1,10 @@
+{
+  "proofline": {
+    "repo": "DEEP13-2-5/A",
+    "bot_matches": ["prooflinedev", "proofline"]
+  },
+  "coderabbit": {
+    "repo": "DEEP13-2-5/B",
+    "bot_matches": ["coderabbitai", "coderabbit"]
+  }
+}
