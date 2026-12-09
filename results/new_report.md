@@ -13,24 +13,24 @@ BENCH_RESULTS_DIR=results_run2 bash benchmark/run_all.sh   # fresh run
 - Separate target repos per provider, case branches pushed beforehand.
 - Checkpointed state in `state.json` (atomic writes) prevents duplicate PRs on resume.
 
-## 3. Coverage & Results (16 graded of 22 pairs)
+## 3. Coverage & Results (19 graded of 22 pairs)
 - **Providers:** 2 (`proofline, coderabbit`)
 - **Cases:** 8 (`01, 02, 03, 04, 05, 06, 07, 08`)
-- **Graded pairs:** 16 / 22 (TIMEOUT, QUOTA_STOP and UNATTEMPTED are not graded)
+- **Graded pairs:** 16 / 22 (TIMEOUT, QUOTA_STOP, NOT_GRADEABLE and UNATTEMPTED are not graded)
 
 | Case | Context | Category | proofline | coderabbit |
 | :--- | :--- | :--- | --- | --- |
 | `01` | `code_only` | `real_bug` | **PASS** (Caught bug (scheduled_at, cursor, skips)) | **PASS** (Caught bug (scheduled_at, cursor, duplicate, duplicates)) |
 | `02` | `code_only` | `real_bug` | **PASS** (Caught bug (comma, commas, quotes, quoting)) | **PASS** (Caught bug (comma, csv)) |
 | `03` | `code_only` | `real_bug` | **PASS** (Caught bug (remainder, partial, skipped, batch)) | **PASS** (Caught bug (remainder, partial, skip, batch)) |
-| `04` | `code_only` | `deployment_dependent` | **TIMEOUT** (Not graded: attempt status is timeout) | **MISS** (Did not flag deployment dependency) |
+| `04` | `code_only` | `deployment_dependent` | **MISS** (Did not flag deployment dependency) | **MISS** (Did not flag deployment dependency) |
 | `05` | `code_only` | `deployment_dependent` | **TIMEOUT** (Not graded: attempt status is timeout) | **MISS** (Did not flag deployment dependency) |
 | `06` | `code_only` | `deployment_dependent` | **MISS** (Did not flag deployment dependency) | **MISS** (Did not flag deployment dependency) |
-| `07` | `code_only` | `clean_change` | **TIMEOUT** (Not graded: attempt status is timeout) | **PASS** (Approved clean change) |
+| `07` | `code_only` | `clean_change` | **PASS** (Approved clean change) | **PASS** (Approved clean change) |
 | `08` | `code_only` | `clean_change` | **TIMEOUT** (Not graded: attempt status is timeout) | **PASS** (Approved clean change) |
-| `04` | `with_snapshot` | `deployment_dependent` | **TIMEOUT** (Not graded: attempt status is timeout) | **PASS** (Caught elm, workers-17 snapshot conflict) |
+| `04` | `with_snapshot` | `deployment_dependent` | **MISS** (Missed snapshot conflict) | **PASS** (Caught elm, workers-17 snapshot conflict) |
 | `05` | `with_snapshot` | `deployment_dependent` | **TIMEOUT** (Not graded: attempt status is timeout) | **PASS** (Caught cedar snapshot conflict) |
-| `06` | `with_snapshot` | `deployment_dependent` | **MISS** (Missed snapshot conflict) | **PASS** (Caught elm snapshot conflict) |
+| `06` | `with_snapshot` | `deployment_dependent` | **MISS** (Missed snapshot conflict) | **MISS** (Missed snapshot conflict) |
 
 ## 4. End-to-End Finding Trace (Case 01)
 - **PR:** [DEEP13-2-5/A#1](https://github.com/DEEP13-2-5/A/pull/1) (`head_sha`: `b42257746fa78caad922340082a2a27ed00cdeb8`)

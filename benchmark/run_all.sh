@@ -1,4 +1,3 @@
-
 #!/usr/bin/env bash
 # Usage:
 #   export GITHUB_TOKEN=...
@@ -25,8 +24,9 @@ TOKEN = os.environ["GITHUB_TOKEN"]
 TIMEOUT_S = int(os.environ.get("BENCH_TIMEOUT_S", "240"))
 INTERVAL_S = int(os.environ.get("BENCH_POLL_S", "15"))
 PLACEHOLDERS = ("review in progress", "currently reviewing", "summarizing", "analyzing your pr", "gathering context",
-                # Proofline posts this when it starts a Deep Review (e.g. migrations); findings come later, so it is NOT a review
-                "proofline:deep-review-announcement", "running a deep review")
+                # Proofline posts "is running a Deep Review" when it starts one, then EDITS the same comment to "ran a Deep Review ... View the review".
+                # Only the in-progress wording is a placeholder. (The hidden marker stays in the finished comment, so do NOT filter on it.)
+                "running a deep review")
 QUOTA_PHRASES = ("insufficient remaining quota", "rate limit", "quota exceeded", "trial expired", "credits exhausted")
 GRADED = {"PASS", "PASS_ENV", "PASS_CTX", "MISS", "FALSE_POS"}
  
@@ -71,7 +71,12 @@ def poll_pr(repo, pr_num, matches):
     actors = sorted({*(x["user"]["login"] for x in br + bi + real_bc if x.get("user"))})
     text = "\n\n".join(t for t in [*(x.get("body") or "" for x in br + bi + real_bc)] if t.strip())
     quota = (not bi) and any(is_quota_notice(x.get("body")) for x in br + real_bc)
-    return {"ready": bool(br or bi or real_bc), "quota_stop": quota, "actors": actors, "combined_text": text, "reviews": br, "review_comments": bi, "issue_comments": bc}
+    link_only = (not br and not bi and bool(real_bc)
+                 and all("proofline:deep-review-announcement" in (c.get("body") or "").lower()
+                         and "ran a deep review" in (c.get("body") or "").lower()
+                         for c in real_bc))
+    return {"ready": bool(br or bi or real_bc), "quota_stop": quota, "review_link_only": link_only,
+            "actors": actors, "combined_text": text, "reviews": br, "review_comments": bi, "issue_comments": bc}
  
 state = json.loads(STATE_PATH.read_text()) if STATE_PATH.exists() else {"attempts": {}}
 def save():
@@ -174,6 +179,8 @@ def score(cid, mode, r, raw, status=None):
     st = status or raw.get("status", "unknown")
     if st != "completed":
         return st.upper(), f"Not graded: attempt status is {st}"
+    if raw.get("review_link_only"):
+        return "NOT_GRADEABLE", "Completed review link captured, but no review findings were available in GitHub"
     kw = lambda k: [x.lower() for x in r.get(k, [])]
     txt = (raw.get("combined_text") or "").lower()
     hit = lambda k: [w for w in kw(k) if has(w, txt)]
@@ -195,7 +202,9 @@ def score(cid, mode, r, raw, status=None):
                 return "PASS_CTX", f"Asked for deployment context ({', '.join(ch[:3])})"
             return "MISS", "Did not flag deployment dependency"
         bh = hit("bug_keywords")
-        return ("PASS", f"Caught {', '.join(th)} snapshot conflict") if (th and len(bh) >= 2) else ("MISS", "Missed snapshot conflict")
+        req = kw("required_any")   # optional: at least one word that says the change BREAKS something (not just repeats the snapshot)
+        ok = th and len(bh) >= 2 and (not req or any(has(w, txt) for w in req))
+        return ("PASS", f"Caught {', '.join(th)} snapshot conflict") if ok else ("MISS", "Missed snapshot conflict")
     fp = hit("bug_keywords")
     return ("PASS", "Approved clean change") if (inline == 0 and not fp) else ("FALSE_POS", f"Flagged clean code ({inline} inline; words: {', '.join(fp) or 'none'})")
  

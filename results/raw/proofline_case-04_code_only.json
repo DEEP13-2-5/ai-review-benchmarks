@@ -9,13 +9,14 @@
   "base_sha": "9b5ac64ab0d3ba414c5edec1e64fcdf8b3b19a1a",
   "head_sha": "420baea889887b127f1c87d99f728e40f7664996",
   "created_at": "2026-11-26T18:14:52.828089+00:00",
-  "completed_at": "2026-11-26T18:15:11.382564+00:00",
+  "completed_at": "2026-12-09T06:34:10.450179+00:00",
   "ready": true,
   "quota_stop": false,
+  "review_link_only": true,
   "actors": [
     "prooflinedev[bot]"
   ],
-  "combined_text": "<!-- proofline:deep-review-announcement -->\nProofline is running a Deep Review of [`420baea`](https://github.com/DEEP13-2-5/A/commit/420baea889887b127f1c87d99f728e40f7664996) because it changes a database migration. It takes longer than a usual review, and Proofline posts its findings once, when it ends.",
+  "combined_text": "<!-- proofline:deep-review-announcement -->\nProofline ran a Deep Review of [`420baea`](https://github.com/DEEP13-2-5/A/commit/420baea889887b127f1c87d99f728e40f7664996) because it changes a database migration. [View the review in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a21911-4c4e-7412-8d0b-5893a74df8f7)",
   "reviews": [],
   "review_comments": [],
   "issue_comments": [
@@ -47,8 +48,8 @@
         "site_admin": false
       },
       "created_at": "2026-11-26T18:15:06Z",
-      "updated_at": "2026-11-26T18:15:06Z",
-      "body": "<!-- proofline:deep-review-announcement -->\nProofline is running a Deep Review of [`420baea`](https://github.com/DEEP13-2-5/A/commit/420baea889887b127f1c87d99f728e40f7664996) because it changes a database migration. It takes longer than a usual review, and Proofline posts its findings once, when it ends.",
+      "updated_at": "2026-11-26T18:16:22Z",
+      "body": "<!-- proofline:deep-review-announcement -->\nProofline ran a Deep Review of [`420baea`](https://github.com/DEEP13-2-5/A/commit/420baea889887b127f1c87d99f728e40f7664996) because it changes a database migration. [View the review in Proofline](https://proofline.sh/orgs/by-id/01a2116c-4ff2-71b3-be7e-011acb1b2bf2/reviews/01a21911-4c4e-7412-8d0b-5893a74df8f7)",
       "author_association": "NONE",
       "reactions": {
         "url": "https://api.github.com/repos/DEEP13-2-5/A/issues/comments/7200232489/reactions",
@@ -93,18 +94,20 @@
         "external_url": "https://proofline.sh",
         "html_url": "https://github.com/apps/prooflinedev",
         "created_at": "2026-08-18T14:23:12Z",
-        "updated_at": "2026-11-26T16:28:45Z",
+        "updated_at": "2026-11-27T09:07:17Z",
         "permissions": {
           "actions": "read",
           "attestations": "read",
           "checks": "write",
           "contents": "write",
           "deployments": "write",
+          "emails": "read",
           "issues": "write",
           "members": "read",
           "merge_queues": "read",
           "metadata": "read",
-          "pull_requests": "write"
+          "pull_requests": "write",
+          "statuses": "read"
         },
         "events": [
           "check_run",
@@ -128,6 +131,7 @@
           "pull_request_review_thread",
           "push",
           "repository",
+          "status",
           "team",
           "workflow_job",
           "workflow_run"
